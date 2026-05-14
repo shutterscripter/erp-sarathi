@@ -1,0 +1,52 @@
+/backend/.env
+/backend/.venv
+/backend/__pycache__
+/backend/build
+
+/frontend/web/.env
+/frontend/web/node_modules
+/frontend/web/build
+
+
+# Logs
+/frontend/web/logs
+/frontend/web/*.log
+/frontend/web/npm-debug.log*
+/frontend/web/yarn-debug.log*
+/frontend/web/yarn-error.log*
+/frontend/web/pnpm-debug.log*
+/frontend/web/lerna-debug.log*
+
+/frontend/web/node_modules
+/frontend/web/dist
+/frontend/web/dist-ssr
+/frontend/web/*.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Chroma DB
+backend/chroma/
+
+# PDFs (optional)
+backend/data/pdfs/
+
+# Env
+.env
+
+# Node
+node_modules/
+dist/
+
+# Editor directories and files
+/frontend/web/.vscode/*
+/frontend/web/!.vscode/extensions.json
+/frontend/web/.idea
+/frontend/web/.DS_Store
+/frontend/web/*.suo
+/frontend/web/*.ntvs*
+/frontend/web/*.njsproj
+/frontend/web/*.sln
+/frontend/web/*.sw?

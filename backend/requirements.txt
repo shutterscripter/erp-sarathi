@@ -1,0 +1,11 @@
+pypdf
+langchain
+langchain-text-splitters
+chromadb 
+pytest
+boto3
+langchain-chroma
+Chroma
+langchain-community
+langchain-core
+sentence-transformers
